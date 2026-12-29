@@ -1153,6 +1153,18 @@
       "stars_delta": 0
     },
     {
+      "name": "pdfblood",
+      "slug": "ohernandezdev/pdfblood",
+      "category": "cli-tui",
+      "description": "Reads, edits and fills PDFs from the command line or Python: Markdown and tables out, merge, split, rotate, forms, images and links.",
+      "stars": 25,
+      "homepage": "https://ohernandezdev.github.io/pdfblood/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "bpip",
       "slug": "tryalan-ai/bpip",
       "category": "cli-tui",

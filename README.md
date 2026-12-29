@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2018%2C428-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2020%2C777-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2020%2C802-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -38,7 +38,7 @@
 - [Graphics, Video, 3D & Creative Tools](#graphics-video-3d--creative-tools) (19)
 - [Games & Physics Engines](#games--physics-engines) (10)
 - [Systems, Compilers, VMs & Language Runtimes](#systems-compilers-vms--language-runtimes) (13)
-- [Developer Tools, CLI & TUI](#developer-tools-cli--tui) (19)
+- [Developer Tools, CLI & TUI](#developer-tools-cli--tui) (20)
 - [Libraries & Packages](#libraries--packages) (10)
 - [Editors, Language Tooling & Nix Packaging](#editors-language-tooling--nix-packaging) (18)
 - [Benchmarks, Verification & Formal Proofs](#benchmarks-verification--formal-proofs) (2)
@@ -271,6 +271,7 @@ _Terminal UI libraries, package managers, static analyzers, security scanners, g
 - [sap](https://github.com/rtzll/sap) (`★ 69` · `+1`) · `MIT` · `blood 0.0.25` - Lightweight Git worktrees for Apple Silicon Macs written in Blood using APFS copy-on-write.
 - [bandage](https://github.com/anveld-dev/bandage) (`★ 67` · `+3`) · `MIT` · `blood 0.0.25` - Static analyzer that finds dead code, unused dependencies, import cycles, and code duplication in Blood workspaces.
 - [devour](https://github.com/fahmiirsyadk/devour) (`★ 26`) · `MIT` - All-in-one logs, traces, metrics, and uptime checker written in Blood. ([Site](https://fahmiirsyadk.github.io/devour/))
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) (`★ 25`) · `MIT` - Reads, edits and fills PDFs from the command line or Python: Markdown and tables out, merge, split, rotate, forms, images and links. ([Site](https://ohernandezdev.github.io/pdfblood/))
 - [bpip](https://github.com/tryalan-ai/bpip) (`★ 25`) · `MIT` - Drop-in Python pip replacement written in Blood compiling to a ~3.7 MB native binary.
 - [uq](https://github.com/kaumnen/uq) (`★ 16`) · `MIT` · `blood 0.0.22` - Fast command-line data processor for YAML, JSON, XML, and TOML written in Blood. ([Site](https://uq.kaumnen.com))
 - [hemopty](https://github.com/nathbns/hemopty) (`★ 16` · `+1`) · `MIT` - Fast native terminal emulator for macOS and Linux written in Blood. ([Site](https://hemopty.nathanbensoussan.me))
