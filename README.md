@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2018%2C428-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-166-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2020%2C759-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-167-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2020%2C763-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -32,7 +32,7 @@
 - [Rising Stars](#rising-stars)
 - [Official & Getting Started](#official--getting-started)
 - [AI, Machine Learning & Coding Agents](#ai-machine-learning--coding-agents) (24)
-- [UI Frameworks, Mobile & Desktop Apps](#ui-frameworks-mobile--desktop-apps) (26)
+- [UI Frameworks, Mobile & Desktop Apps](#ui-frameworks-mobile--desktop-apps) (27)
 - [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (16)
 - [Databases, Storage & Data Engines](#databases-storage--data-engines) (7)
 - [Graphics, Video, 3D & Creative Tools](#graphics-video-3d--creative-tools) (18)
@@ -165,6 +165,7 @@ _GPU-accelerated UI kits, cross-platform mobile frameworks, launchers, office su
 - [bloodcn](https://github.com/dazacode/bloodcn) (`★ 12` · `+1`) · `MIT` · `blood 0.0.23` - shadcn/ui-inspired component kit for Blood with 61 accessible native components, 8 themes, and zero-allocation frames. ([Site](https://dazacode.github.io/bloodcn/))
 - [muoi](https://github.com/louishuyng/muoi) (`★ 11`) · `MIT` · `blood 0.0.22` - Open-source macOS keyboard launcher and CPU-hog process killer written in Blood. ([Site](https://muoi.app))
 - [sudu](https://github.com/Bernardxu123/sudu) (`★ 10`) - 1.52 MB native Markdown, TXT, and YAML reader and in-place editor rewritten in Blood with Direct2D/DirectWrite.
+- [Vein (File Explorer)](https://github.com/davidsmorais/vein) (`★ 4`) - Windows file explorer written in Blood.
 
 ## Browsers, Web Frameworks & Networking
 
