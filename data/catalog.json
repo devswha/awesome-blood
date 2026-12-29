@@ -1981,6 +1981,18 @@
       "stars_delta": 0
     },
     {
+      "name": "trauma",
+      "slug": "davidsmorais/trauma",
+      "category": "ai-agents",
+      "description": "Meeting transcriber written in Blood with AI-generated notes and summaries.",
+      "stars": 1,
+      "homepage": "",
+      "license": "",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-ts-mode",
       "slug": "GodJeam/blood-ts-mode",
       "category": "editors-packaging",
