@@ -2089,6 +2089,18 @@
       "stars_delta": 0
     },
     {
+      "name": "blood-dav",
+      "slug": "blood-labs/blood-dav",
+      "category": "browsers-web",
+      "description": "A standalone WebDAV server for testing sync clients with files in memory or on disk on macOS and Linux.",
+      "stars": 1,
+      "homepage": "https://blood-labs.github.io/blood-dav/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
       "name": "idea-blood",
       "slug": "mhartington/idea-blood",
       "category": "editors-packaging",
