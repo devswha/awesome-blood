@@ -2209,6 +2209,18 @@
       "stars_delta": 0
     },
     {
+      "name": "bleed-git",
+      "slug": "duketopceo/bleed-git",
+      "category": "cli-tui",
+      "description": "Git-compatible version control engine written in pure Blood with zero C or FFI.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.23",
+      "stars_delta": 0
+    },
+    {
       "name": "centrifuge",
       "slug": "uhvesta/centrifuge",
       "category": "editors-packaging",
