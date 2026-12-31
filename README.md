@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2025%2C900-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C983-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C984-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -40,7 +40,7 @@
 - [Systems, Compilers, VMs & Language Runtimes](#systems-compilers-vms--language-runtimes) (13)
 - [Developer Tools, CLI & TUI](#developer-tools-cli--tui) (19)
 - [Libraries & Packages](#libraries--packages) (10)
-- [Editors, Language Tooling & Nix Packaging](#editors-language-tooling--nix-packaging) (18)
+- [Editors, Language Tooling & Nix Packaging](#editors-language-tooling--nix-packaging) (19)
 - [Benchmarks, Verification & Formal Proofs](#benchmarks-verification--formal-proofs) (2)
 - [Registries, Directories & Awesome Lists](#registries-directories--awesome-lists) (8)
 - [First-Party Standard Packages](#first-party-standard-packages)
@@ -319,6 +319,7 @@ _Tree-sitter grammars, editor extensions (VS Code, Zed, Neovim, Vim, Emacs, JetB
 - [blood.nvim](https://github.com/shime/blood.nvim) (`★ 1`) · `MIT` - Neovim plugin for Blood syntax highlighting.
 - [blood-lang.vim](https://github.com/shmup/blood-lang.vim) (`★ 1`) - Vim syntax and filetype support for Blood.
 - [blood-fmt](https://github.com/uhvesta/blood-fmt) (`★ 1`) · `MIT` · `blood 0.0.23` - Vertical-first, lossless, configurable code formatter for Blood.
+- [BloodSugar](https://github.com/z99wE/BloodSugar) (`★ 1`) · `MIT` · `blood 0.0.25` - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers. ([Site](https://github.com/z99wE/BloodSugar))
 - [blood-mode](https://github.com/0xhenrique/blood-mode) (`★ 0`) · `GPL-3.0` - GNU Emacs major mode for Blood with check, build, test, and Eglot support.
 - [blud](https://github.com/2na3k/blud) (`★ 0`) · `MIT` - Standalone Blood Language Server (LSP) written in Blood with VS Code, Zed, and Neovim integrations.
 - [centrifuge](https://github.com/uhvesta/centrifuge) (`★ 0`) · `MIT` · `blood 0.0.23` - Clippy-style complexity, layout-packing, and style-guide linter for Blood.
