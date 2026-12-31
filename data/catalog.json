@@ -2089,6 +2089,18 @@
       "stars_delta": 0
     },
     {
+      "name": "blood-fall",
+      "slug": "rchasman/blood-fall",
+      "category": "ai-agents",
+      "description": "Voice-first macOS desktop agent written in pure Blood with local Metal voice inference, structured concurrency, and computer-use automation.",
+      "stars": 2,
+      "homepage": "https://blood-fall.vercel.app",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "idea-blood",
       "slug": "mhartington/idea-blood",
       "category": "editors-packaging",
