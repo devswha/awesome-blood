@@ -2209,6 +2209,18 @@
       "stars_delta": 0
     },
     {
+      "name": "blood-garden",
+      "slug": "rchasman/blood-garden",
+      "category": "graphics-media",
+      "description": "Browser botanical transect of 524,288 plants trained by a 7,456-parameter pure-Blood SIMD128 WebAssembly transformer inspired by microgpt-blood and rendered on WebGPU.",
+      "stars": 0,
+      "homepage": "https://blood-garden.vercel.app",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
       "name": "centrifuge",
       "slug": "uhvesta/centrifuge",
       "category": "editors-packaging",
