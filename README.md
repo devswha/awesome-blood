@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2030%2C640-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2029%2C788-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2029%2C896-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -34,7 +34,7 @@
 - [AI, Machine Learning & Coding Agents](#ai-machine-learning--coding-agents) (25)
 - [UI Frameworks, Mobile & Desktop Apps](#ui-frameworks-mobile--desktop-apps) (29)
 - [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (17)
-- [Databases, Storage & Data Engines](#databases-storage--data-engines) (7)
+- [Databases, Storage & Data Engines](#databases-storage--data-engines) (8)
 - [Graphics, Video, 3D & Creative Tools](#graphics-video-3d--creative-tools) (19)
 - [Games & Physics Engines](#games--physics-engines) (10)
 - [Systems, Compilers, VMs & Language Runtimes](#systems-compilers-vms--language-runtimes) (13)
@@ -199,6 +199,7 @@ _Versioned databases, SQL/OLAP engines, Redis-compatible stores, database GUIs, 
 - [bloodql](https://github.com/UrosNikolic/bloodql) (`★ 399` · `+184`) · `MIT` · `blood 0.0.19` - Fast native open-source database GUI in Blood supporting PostgreSQL, MySQL, SQLite, and ClickHouse on macOS and Linux. ([Site](https://bloodql.com))
 - [BloodDB](https://github.com/0xkernveil/BloodDB) (`★ 158` · `+19`) · `MIT` - Single-file versioned database in Blood with Git-like branches, 3-way merge, exact SIMD vector search, and WebAssembly support.
 - [flowscope](https://github.com/pondpilot/flowscope) (`★ 113` · `+1`) · `Apache-2.0` · `blood 0.0.23` - Privacy-first SQL lineage engine supporting PostgreSQL, Snowflake, BigQuery, and DuckDB with a Blood implementation. ([Site](https://flowscope.pondpilot.io))
+- [bloodstat](https://github.com/ogentoai/bloodstat) (`★ 108`) · `MIT` · `blood 0.0.28` - Product analytics server that takes events from PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking. ([Site](https://ogentoai.github.io/bloodstat/))
 - [iceblood](https://github.com/nicosuave/iceblood) (`★ 48` · `+17`) · `MIT` · `blood 0.0.24` - Apache Iceberg-native OLAP engine compatible with the DuckDB SQL dialect written in Blood. ([Site](https://iceblood.org))
 - [pulse](https://github.com/SnaetWarre/pulse) (`★ 19` · `+2`) · `MIT` · `blood 0.0.26` - Redis-compatible in-memory data store written in Blood.
 - [spatter](https://github.com/rvcas/spatter) (`★ 13`) · `MIT` - Drizzle-inspired type-safe SQL query builder for Blood. ([Site](https://spatter.rvcas.dev))

@@ -577,6 +577,18 @@
       "stars_delta": 27
     },
     {
+      "name": "bloodstat",
+      "slug": "ogentoai/bloodstat",
+      "category": "databases-data",
+      "description": "Product analytics server that takes events from PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking.",
+      "stars": 108,
+      "homepage": "https://ogentoai.github.io/bloodstat/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-stt",
       "slug": "forktheseguys/blood-stt",
       "category": "ai-agents",
