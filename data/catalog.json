@@ -1993,6 +1993,18 @@
       "stars_delta": 0
     },
     {
+      "name": "blood-mssql",
+      "slug": "culpritsql/blood-mssql",
+      "category": "databases-data",
+      "description": "SQL Server driver with streaming queries, transactions and bulk copy over TDS 8.0.",
+      "stars": 3,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
       "name": "bit",
       "slug": "maria-rcks/bit",
       "category": "cli-tui",

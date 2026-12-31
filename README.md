@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2025%2C900-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C983-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2026%2C986-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -34,7 +34,7 @@
 - [AI, Machine Learning & Coding Agents](#ai-machine-learning--coding-agents) (25)
 - [UI Frameworks, Mobile & Desktop Apps](#ui-frameworks-mobile--desktop-apps) (29)
 - [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (17)
-- [Databases, Storage & Data Engines](#databases-storage--data-engines) (7)
+- [Databases, Storage & Data Engines](#databases-storage--data-engines) (8)
 - [Graphics, Video, 3D & Creative Tools](#graphics-video-3d--creative-tools) (19)
 - [Games & Physics Engines](#games--physics-engines) (10)
 - [Systems, Compilers, VMs & Language Runtimes](#systems-compilers-vms--language-runtimes) (13)
@@ -203,6 +203,7 @@ _Versioned databases, SQL/OLAP engines, Redis-compatible stores, database GUIs, 
 - [pulse](https://github.com/SnaetWarre/pulse) (`★ 18` · `+1`) · `MIT` · `blood 0.0.26` - Redis-compatible in-memory data store written in Blood.
 - [spatter](https://github.com/rvcas/spatter) (`★ 13`) · `MIT` - Drizzle-inspired type-safe SQL query builder for Blood. ([Site](https://spatter.rvcas.dev))
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) (`★ 11` · `+1`) · `MIT` · `blood 0.0.26` - MongoDB client library for Blood. ([Site](https://mongo.bloodpkgs.org/))
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) (`★ 3`) · `MIT` · `blood 0.0.28` - SQL Server driver with streaming queries, transactions and bulk copy over TDS 8.0.
 
 ## Graphics, Video, 3D & Creative Tools
 
