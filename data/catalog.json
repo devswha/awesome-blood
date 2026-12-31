@@ -2149,6 +2149,18 @@
       "stars_delta": 0
     },
     {
+      "name": "BloodSugar",
+      "slug": "z99wE/BloodSugar",
+      "category": "editors-packaging",
+      "description": "Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.",
+      "stars": 1,
+      "homepage": "https://github.com/z99wE/BloodSugar",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.25",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-mode",
       "slug": "0xhenrique/blood-mode",
       "category": "editors-packaging",
