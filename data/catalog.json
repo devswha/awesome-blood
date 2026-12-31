@@ -2209,6 +2209,18 @@
       "stars_delta": 0
     },
     {
+      "name": "bloodseo",
+      "slug": "ogentoai/bloodseo",
+      "category": "browsers-web",
+      "description": "SEO tool rebuilt from OpenSEO, with keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and as an MCP server.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
       "name": "centrifuge",
       "slug": "uhvesta/centrifuge",
       "category": "editors-packaging",
