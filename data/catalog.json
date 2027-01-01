@@ -2219,6 +2219,18 @@
       "archived": false,
       "toolchain": "0.0.23",
       "stars_delta": 0
+    },
+    {
+      "name": "Tokiobleeds",
+      "slug": "yuriharrison/Tokiobleeds",
+      "category": "browsers-web",
+      "description": "A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
     }
   ]
 }

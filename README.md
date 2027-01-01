@@ -11,7 +11,7 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2033%2C847-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
   <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2032%2C273-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
@@ -33,7 +33,7 @@
 - [Official & Getting Started](#official--getting-started)
 - [AI, Machine Learning & Coding Agents](#ai-machine-learning--coding-agents) (25)
 - [UI Frameworks, Mobile & Desktop Apps](#ui-frameworks-mobile--desktop-apps) (29)
-- [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (17)
+- [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (18)
 - [Databases, Storage & Data Engines](#databases-storage--data-engines) (7)
 - [Graphics, Video, 3D & Creative Tools](#graphics-video-3d--creative-tools) (19)
 - [Games & Physics Engines](#games--physics-engines) (10)
@@ -191,6 +191,7 @@ _From-scratch web browsers, web frameworks, HTTP servers, durable actors, P2P st
 - [rain](https://github.com/abradburne/rain) (`★ 12`) - AI-first web framework in Blood with stdio MCP server, speculative transactional intents, in-memory route probing, and SQLite/PostgreSQL migrations.
 - [blood-golem](https://github.com/golemcloud/blood-golem) (`★ 10`) · `Apache-2.0` - Official Blood SDK for writing durable WebAssembly actors and functions on Golem.
 - [blood-tls-client](https://github.com/ahmethacibalgil/blood-tls-client) (`★ 0`) · `MIT` · `blood 0.0.26` - Experimental HTTP client library reproducing browser TLS, HTTP/2, and HTTP/3 fingerprints via tls-client bindings.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) (`★ 0`) · `MIT` - A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.
 
 ## Databases, Storage & Data Engines
 
