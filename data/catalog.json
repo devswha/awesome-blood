@@ -1357,12 +1357,12 @@
       "stars_delta": 14
     },
     {
-      "name": "blood-oath (Proofs)",
-      "slug": "komplexkonjugat/blood-oath",
+      "name": "Bloath",
+      "slug": "komplexkonjugat/bloath",
       "category": "benchmarks-verification",
-      "description": "Formal proof and contract verification showcase written in Blood.",
+      "description": "Formal verifier for Blood with a 620-line pure-Blood proof kernel, machine-code validation, and independent Lean 4 soundness proofs.",
       "stars": 24,
-      "homepage": "https://blood-oath.bloodpkgs.org/",
+      "homepage": "https://www.bloath.dev/",
       "license": "MIT",
       "archived": false,
       "toolchain": "0.0.30",
