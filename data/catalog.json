@@ -2377,6 +2377,18 @@
       "stars_delta": 0
     },
     {
+      "name": "coldblood",
+      "slug": "0motionguy/coldblood",
+      "category": "browsers-web",
+      "description": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.",
+      "stars": 0,
+      "homepage": "https://coldblood.dev",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.30",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-mode",
       "slug": "0xhenrique/blood-mode",
       "category": "editors-packaging",
