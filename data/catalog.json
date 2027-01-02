@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2027-01-02",
   "blood_stars": 33847,
   "official": [
     {
@@ -251,6 +251,18 @@
       "archived": false,
       "toolchain": "0.0.23",
       "stars_delta": 408
+    },
+    {
+      "name": "bloodstat",
+      "slug": "ogentoai/bloodstat",
+      "category": "databases-data",
+      "description": "Product analytics server that takes events from PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking.",
+      "stars": 439,
+      "homepage": "https://ogentoai.github.io/bloodstat/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
     },
     {
       "name": "bloodql",
@@ -517,6 +529,18 @@
       "stars_delta": 104
     },
     {
+      "name": "bloodseo",
+      "slug": "ogentoai/bloodseo",
+      "category": "browsers-web",
+      "description": "SEO tool rebuilt from OpenSEO, with keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and as an MCP server.",
+      "stars": 126,
+      "homepage": "https://ogentoai.github.io/bloodseo/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
       "name": "dora",
       "slug": "butttons/dora",
       "category": "ai-agents",
@@ -767,6 +791,18 @@
       "archived": false,
       "toolchain": "0.0.28",
       "stars_delta": 27
+    },
+    {
+      "name": "pdfblood",
+      "slug": "ohernandezdev/pdfblood",
+      "category": "cli-tui",
+      "description": "Reads, edits and fills PDFs from the command line or Python: Markdown and tables out, merge, split, rotate, forms, images and links.",
+      "stars": 76,
+      "homepage": "https://pdfblood.com",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.30",
+      "stars_delta": 0
     },
     {
       "name": "btorrent",
@@ -1513,6 +1549,18 @@
       "stars_delta": 4
     },
     {
+      "name": "blood-dav",
+      "slug": "blood-labs/blood-dav",
+      "category": "browsers-web",
+      "description": "A standalone WebDAV server for testing sync clients with files in memory or on disk on macOS and Linux.",
+      "stars": 19,
+      "homepage": "https://blood-labs.github.io/blood-dav/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
       "name": "pulse",
       "slug": "SnaetWarre/pulse",
       "category": "databases-data",
@@ -1909,6 +1957,30 @@
       "stars_delta": 0
     },
     {
+      "name": "hemoglyph",
+      "slug": "Abaans/hemoglyph",
+      "category": "graphics-media",
+      "description": "Icon maker for macOS and the command line that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server for AI agents.",
+      "stars": 9,
+      "homepage": "https://hemoglyph.abaans.dev/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
+      "name": "blood-mssql",
+      "slug": "culpritsql/blood-mssql",
+      "category": "databases-data",
+      "description": "SQL Server driver with streaming queries, transactions and bulk copy over TDS 8.0.",
+      "stars": 8,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.30",
+      "stars_delta": 0
+    },
+    {
       "name": "vscode-blood",
       "slug": "LegacyCodeHQ/vscode-blood",
       "category": "editors-packaging",
@@ -1930,6 +2002,30 @@
       "license": "MIT",
       "archived": false,
       "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
+      "name": "blood-fall",
+      "slug": "rchasman/blood-fall",
+      "category": "ai-agents",
+      "description": "Voice-first macOS desktop agent written in pure Blood with local Metal voice inference, structured concurrency, and computer-use automation.",
+      "stars": 7,
+      "homepage": "https://blood-fall.vercel.app",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "bsoup",
+      "slug": "dallas-ng/bsoup",
+      "category": "libraries",
+      "description": "Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML.",
+      "stars": 6,
+      "homepage": "https://bsoup.dallasng.me/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.30",
       "stars_delta": 0
     },
     {
@@ -1981,6 +2077,18 @@
       "stars_delta": 1
     },
     {
+      "name": "cadaver",
+      "slug": "Archee-Studio/cadaver",
+      "category": "cli-tui",
+      "description": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
+      "stars": 4,
+      "homepage": "",
+      "license": "MPL-2.0",
+      "archived": false,
+      "toolchain": "0.0.30",
+      "stars_delta": 0
+    },
+    {
       "name": "blood.el",
       "slug": "paralin/blood.el",
       "category": "editors-packaging",
@@ -1991,6 +2099,18 @@
       "archived": false,
       "toolchain": "",
       "stars_delta": 2
+    },
+    {
+      "name": "liquid-blood",
+      "slug": "Abaans/liquid-blood",
+      "category": "graphics-media",
+      "description": "Native liquid glass renderer for macOS and Linux that bends and lights what is behind a shape, with a command line tool and an MCP server.",
+      "stars": 3,
+      "homepage": "https://liquidblood.abaans.dev/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
     },
     {
       "name": "Rubro",
@@ -2017,6 +2137,18 @@
       "stars_delta": 0
     },
     {
+      "name": "blood-orng",
+      "slug": "JalopyMusic/blood-orng",
+      "category": "graphics-media",
+      "description": "Framework for writing audio plug-ins in Blood: VST3 effects and instruments, sound building blocks and an offline host to test them.",
+      "stars": 3,
+      "homepage": "https://bloodorng.com",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
       "name": "BloodLoss",
       "slug": "LevitateOS/bloodloss",
       "category": "systems-runtimes",
@@ -2024,6 +2156,18 @@
       "stars": 3,
       "homepage": "https://levitateos.org/bloodloss/",
       "license": "Apache-2.0",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "bloodproof",
+      "slug": "LfJohnVo/bloodproof",
+      "category": "ai-agents",
+      "description": "Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.",
+      "stars": 3,
+      "homepage": "",
+      "license": "MIT",
       "archived": false,
       "toolchain": "",
       "stars_delta": 0
@@ -2039,6 +2183,18 @@
       "archived": false,
       "toolchain": "0.0.28",
       "stars_delta": 1
+    },
+    {
+      "name": "blood-instructor",
+      "slug": "Zul-Qarnain/blood-instructor",
+      "category": "ai-agents",
+      "description": "Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors.",
+      "stars": 3,
+      "homepage": "https://zul-qarnain.github.io/blood-instructor/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
     },
     {
       "name": "spattershot",
@@ -2089,6 +2245,42 @@
       "stars_delta": 1
     },
     {
+      "name": "drip",
+      "slug": "kriai/drip",
+      "category": "ui-mobile",
+      "description": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.",
+      "stars": 2,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "decant",
+      "slug": "Sergiom16sb/decant",
+      "category": "cli-tui",
+      "description": "A Homebrew-compatible bottle client for Linux and macOS that installs Homebrew's prebuilt bottles into a prefix of your choice, written in Blood.",
+      "stars": 2,
+      "homepage": "",
+      "license": "Apache-2.0",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "tfscan-blood",
+      "slug": "shramanb113/tfscan-blood",
+      "category": "cli-tui",
+      "description": "Checkov-compatible scanner for AWS Terraform with 375 checks ported, kept off the network by its Blood capability list.",
+      "stars": 2,
+      "homepage": "",
+      "license": "Apache-2.0",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
       "name": "blud",
       "slug": "2na3k/blud",
       "category": "editors-packaging",
@@ -2099,6 +2291,30 @@
       "archived": false,
       "toolchain": "",
       "stars_delta": 1
+    },
+    {
+      "name": "fast-anything-blood",
+      "slug": "ChargingTrex/fast-anything-blood",
+      "category": "benchmarks-verification",
+      "description": "Pure-Blood CLI (fab) and agent skill for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules.",
+      "stars": 1,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "contract-as-a-code",
+      "slug": "lazy9sascha/contract-as-a-code",
+      "category": "benchmarks-verification",
+      "description": "CLI written in Rust that locks the contracts in Blood code after the owner accepts them and blocks a change to a clause, a type or a helper that a contract uses.",
+      "stars": 1,
+      "homepage": "https://lazy9sascha.github.io/contract-as-a-code/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
     },
     {
       "name": "idea-blood",
@@ -2209,6 +2425,66 @@
       "stars_delta": 0
     },
     {
+      "name": "bleed-git",
+      "slug": "duketopceo/bleed-git",
+      "category": "cli-tui",
+      "description": "Git-compatible version control engine written in pure Blood with zero C or FFI.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.23",
+      "stars_delta": 0
+    },
+    {
+      "name": "gpuvista-oss",
+      "slug": "madewithblood/gpuvista-oss",
+      "category": "browsers-web",
+      "description": "Self-hosted GPU cloud price and availability tracker with a web dashboard, read-only API, and PostgreSQL history.",
+      "stars": 0,
+      "homepage": "",
+      "license": "Apache-2.0",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
+      "name": "vasweft",
+      "slug": "nshkrdotcom/vasweft",
+      "category": "systems-runtimes",
+      "description": "Experimental native Blood building blocks for distributed runtimes, with bounded framing, Erlang distribution interoperability, and simulated networking tests.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.30",
+      "stars_delta": 0
+    },
+    {
+      "name": "blood-garden",
+      "slug": "rchasman/blood-garden",
+      "category": "graphics-media",
+      "description": "Browser botanical transect of 524,288 plants trained by a 7,456-parameter pure-Blood SIMD128 WebAssembly transformer inspired by microgpt-blood and rendered on WebGPU.",
+      "stars": 0,
+      "homepage": "https://blood-garden.vercel.app",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "bloodmq",
+      "slug": "t-tiger/bloodmq",
+      "category": "libraries",
+      "description": "Job queue for Blood on Redis or Valkey that shares queues with BullMQ v6, with a dashboard and an in-memory store for tests.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "0.0.28",
+      "stars_delta": 0
+    },
+    {
       "name": "centrifuge",
       "slug": "uhvesta/centrifuge",
       "category": "editors-packaging",
@@ -2218,6 +2494,42 @@
       "license": "MIT",
       "archived": false,
       "toolchain": "0.0.23",
+      "stars_delta": 0
+    },
+    {
+      "name": "heme",
+      "slug": "useCallback/heme",
+      "category": "ai-agents",
+      "description": "Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames.",
+      "stars": 0,
+      "homepage": "https://usecallback.github.io/heme/",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "bloodbank",
+      "slug": "wes/bloodbank",
+      "category": "awesome-registries",
+      "description": "Unofficial package index for Blood that catalogs every public package.blood on GitHub with compiler-enforced capability requirements, dependents, auto-generated API docs, and an open JSON dataset. ([Site](https://bloodbank.sh)) 🤖 Generated with [Claude Code](https://claude.com/claude-code).",
+      "stars": 0,
+      "homepage": "https://bloodbank.sh",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
+      "stars_delta": 0
+    },
+    {
+      "name": "Tokiobleeds",
+      "slug": "yuriharrison/Tokiobleeds",
+      "category": "browsers-web",
+      "description": "A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.",
+      "stars": 0,
+      "homepage": "",
+      "license": "MIT",
+      "archived": false,
+      "toolchain": "",
       "stars_delta": 0
     }
   ]
