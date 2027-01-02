@@ -1,4 +1,5 @@
-/// Awesome Blood launch reel: 165 curated Blood open-source projects, live star leaderboard, and pure-Blood CLI.
+/// Awesome Blood 2027 Weekly Rising Stars reel: 203 curated Blood open-source projects,
+/// 32,987 community stars, live Rising Stars Top 6, and pure-Blood blood-web directory.
 /// Stage coordinates: 960 x 540 points, rendered at 1920 x 1080 @ 60fps via Bloodshot.
 namespace bloodshot.awesome_blood
 
@@ -54,6 +55,11 @@ priv fn fmt_u64_commas(n: u64) -> str {
     out.to_str() ?? raw
 }
 
+priv fn fmt_plus_u64(n: u64) -> str {
+    let body = fmt_u64_commas(n)
+    "+${body}"
+}
+
 @derive(Copy)
 pub struct Rig {
     pub pill_w: f32
@@ -77,7 +83,7 @@ priv fn draw_centered_text(
     ink: ui.Color,
 ) {
     let x = 480.0 - width * 0.5
-    bloodshot.draw_text_spec(mut v, mut stage, key, text, bloodshot.TextSpec { x, y, size_pt, face, ink })
+    bloodshot.draw_text(mut v, mut stage, key, text, bloodshot.TextSpec { x, y, size_pt, face, ink })
 }
 
 priv fn draw_act1(
@@ -96,15 +102,15 @@ priv fn draw_act1(
     // Top badge pill
     let pw = r.pill_w + 34.0
     let pill_rect = ui.Rect.new(480.0 - pw * 0.5, 146.0, pw, 28.0)
-    let _ = bloodshot.draw_pill_spec(mut v, "a1_pill", pill_rect, bloodshot.PillSpec {
+    let _ = bloodshot.draw_pill(mut v, "a1_pill", pill_rect, bloodshot.PillSpec {
         fill: with_alpha(CRIMSON, 0.16 * a),
         border: with_alpha(CRIMSON, 0.45 * a),
         border_w: 1.0,
     })
-    draw_centered_text(mut v, mut stage, "a1_pill_t", "PURE BLOOD  ·  165 OPEN-SOURCE PROJECTS", r.pill_w, 152.5, 12.0, ui.FACE_SEMIBOLD, with_alpha(CRIMSON_GLOW, a))
+    draw_centered_text(mut v, mut stage, "a1_pill_t", "WEEKLY RISING STARS  ·  JAN 2027  ·  203 PROJECTS", r.pill_w, 152.5, 12.0, ui.FACE_SEMIBOLD, with_alpha(CRIMSON_GLOW, a))
 
     // Hero title with masked rise
-    bloodshot.draw_masked_rise_spec(mut v, mut stage, "a1_title", "Awesome Blood", bloodshot.MaskedRiseSpec {
+    bloodshot.draw_masked_rise(mut v, mut stage, "a1_title", "Awesome Blood", bloodshot.MaskedRiseSpec {
         x: 480.0 - r.title_w * 0.5,
         y: 196.0,
         size_pt: 68.0,
@@ -117,14 +123,14 @@ priv fn draw_act1(
     // Crimson accent bar
     let bw = 4.0 + 152.0 * bar_u
     let bar = ui.Rect.new(480.0 - bw * 0.5, 290.0, bw, 3.5)
-    let _ = bloodshot.draw_panel_spec(mut v, "a1_bar", bar, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "a1_bar", bar, bloodshot.PanelSpec {
         radius: 2.0,
         fill: with_alpha(CRIMSON, a * bar_u),
     })
 
-    // Subtitle & repo URL
-    draw_centered_text(mut v, mut stage, "a1_sub", "Star-ranked ecosystem for the Blood programming language.", r.sub_w, 314.0, 19.0, ui.FACE_REGULAR, with_alpha(INK_MID, sub_a))
-    draw_centered_text(mut v, mut stage, "a1_url", "github.com/devswha/awesome-blood", r.url_sm_w, 354.0, 14.0, ui.FACE_MONO, with_alpha(INK_DIM, sub_a))
+    // Subtitle & live directory URL
+    draw_centered_text(mut v, mut stage, "a1_sub", "200+ curated open-source repos for the Blood language.", r.sub_w, 314.0, 19.0, ui.FACE_REGULAR, with_alpha(INK_MID, sub_a))
+    draw_centered_text(mut v, mut stage, "a1_url", "devswha.github.io/awesome-blood", r.url_sm_w, 354.0, 14.0, ui.FACE_MONO, with_alpha(INK_DIM, sub_a))
 }
 
 priv fn draw_metric_card(
@@ -140,26 +146,25 @@ priv fn draw_metric_card(
     caption: str,
 ) {
     let rect = ui.Rect.new(x, y, 252.0, 184.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "${key}_bg", rect, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "${key}_bg", rect, bloodshot.PanelSpec {
         radius: 16.0,
         fill: with_alpha(CARD, a),
         border: with_alpha(BORDER_SUBTLE, a),
         border_w: 1.0,
         shadow_alpha: 0.25 * a,
     })
-    // Top accent bar inside card
     let bar = ui.Rect.new(x + 24.0, y + 22.0, 44.0, 3.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "${key}_ac", bar, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "${key}_ac", bar, bloodshot.PanelSpec {
         radius: 1.5,
         fill: with_alpha(accent, a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "${key}_ey", eyebrow, bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "${key}_ey", eyebrow, bloodshot.TextSpec {
         x: x + 24.0, y: y + 40.0, size_pt: 12.0, face: ui.FACE_SEMIBOLD, ink: with_alpha(INK_DIM, a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "${key}_val", value_str, bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "${key}_val", value_str, bloodshot.TextSpec {
         x: x + 24.0, y: y + 72.0, size_pt: 44.0, face: ui.FACE_BOLD, ink: with_alpha(INK_HI, a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "${key}_cap", caption, bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "${key}_cap", caption, bloodshot.TextSpec {
         x: x + 24.0, y: y + 140.0, size_pt: 13.0, face: ui.FACE_REGULAR, ink: with_alpha(INK_MID, a),
     })
 }
@@ -173,10 +178,10 @@ priv fn draw_act2(
     let a = window_alpha(t, 2540, 5060, 200, 220)
     if a <= 0.005 { return }
 
-    bloodshot.draw_text_spec(mut v, mut stage, "a2_ey", "ECOSYSTEM SNAPSHOT  ·  DEC 2026", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a2_ey", "ECOSYSTEM VELOCITY  ·  JAN 2, 2027", bloodshot.TextSpec {
         x: 74.0, y: 74.0, size_pt: 12.0, face: ui.FACE_SEMIBOLD, ink: with_alpha(CRIMSON_GLOW, a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "a2_h", "Scanned from GitHub, curated in pure Blood.", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a2_h", "Past 200+ Blood projects — stars 2x in a week.", bloodshot.TextSpec {
         x: 74.0, y: 98.0, size_pt: 28.0, face: ui.FACE_BOLD, ink: with_alpha(INK_HI, a),
     })
 
@@ -184,36 +189,36 @@ priv fn draw_act2(
     let u2 = ease_out(bloodshot.ramp(t, bloodshot.ms(2800), bloodshot.ms(900)))
     let u3 = ease_out(bloodshot.ramp(t, bloodshot.ms(2950), bloodshot.ms(950)))
 
-    let n1 = (4077.0 * u1 + 0.5).to_u64()
-    let n2 = (165.0 * u2 + 0.5).to_u64()
-    let n3 = (19044.0 * u3 + 0.5).to_u64()
+    let n1 = (203.0 * u1 + 0.5).to_u64()
+    let n2 = (32987.0 * u2 + 0.5).to_u64()
+    let n3 = (33847.0 * u3 + 0.5).to_u64()
 
     let y_off1 = (1.0 - ease_out(bloodshot.ramp(t, bloodshot.ms(2600), bloodshot.ms(380)))) * 18.0
     let y_off2 = (1.0 - ease_out(bloodshot.ramp(t, bloodshot.ms(2720), bloodshot.ms(380)))) * 18.0
     let y_off3 = (1.0 - ease_out(bloodshot.ramp(t, bloodshot.ms(2840), bloodshot.ms(380)))) * 18.0
 
-    draw_metric_card(mut v, mut stage, "c1", 74.0, 174.0 + y_off1, a, INK_MID, "REPOS SCANNED", fmt_u64_commas(n1), "Verified via GitHub GraphQL")
-    draw_metric_card(mut v, mut stage, "c2", 354.0, 174.0 + y_off2, a, CRIMSON, "CURATED PROJECTS", fmt_u64_commas(n2), "Across 12 focused categories")
-    draw_metric_card(mut v, mut stage, "c3", 634.0, 174.0 + y_off3, a, AMBER, "COMMUNITY STARS", fmt_u64_commas(n3), "Excluding core compiler repo")
+    draw_metric_card(mut v, mut stage, "c1", 74.0, 174.0 + y_off1, a, CRIMSON, "CURATED PROJECTS", fmt_u64_commas(n1), "+26 new community submissions")
+    draw_metric_card(mut v, mut stage, "c2", 354.0, 174.0 + y_off2, a, AMBER, "COMMUNITY STARS", fmt_u64_commas(n2), "Across 12 focused categories")
+    draw_metric_card(mut v, mut stage, "c3", 634.0, 174.0 + y_off3, a, EMERALD, "CORE COMPILER", fmt_u64_commas(n3), "anomalyco/blood stars (2x)")
 
     // Bottom info pill
     let pw = r.act2_pill_w + 36.0
     let pill = ui.Rect.new(480.0 - pw * 0.5, 412.0, pw, 32.0)
-    let _ = bloodshot.draw_pill_spec(mut v, "a2_pill", pill, bloodshot.PillSpec {
+    let _ = bloodshot.draw_pill(mut v, "a2_pill", pill, bloodshot.PillSpec {
         fill: with_alpha(CARD_DARK, a),
         border: with_alpha(BORDER_SUBTLE, a),
         border_w: 1.0,
     })
-    draw_centered_text(mut v, mut stage, "a2_pt", "Core compiler anomalyco/blood  ·  16,710 stars  ·  Zero external scripts", r.act2_pill_w, 420.5, 13.0, ui.FACE_MEDIUM, with_alpha(INK_MID, a))
+    draw_centered_text(mut v, mut stage, "a2_pt", "Pure Blood CLI  ·  anomalyco/blood-web Live Site  ·  Auto-PR Bot", r.act2_pill_w, 420.5, 13.0, ui.FACE_MEDIUM, with_alpha(INK_MID, a))
 }
 
-priv fn draw_leader_row(
+priv fn draw_rising_row(
     mut v: ui.View<bloodshot.PreviewMsg>,
     mut stage: bloodshot.Stage,
     idx: u64,
     rank_label: str,
     repo_name: str,
-    stars: u64,
+    gain: u64,
     ratio: f32,
     bar_color: ui.Color,
     t: u64,
@@ -226,7 +231,7 @@ priv fn draw_leader_row(
 
     let y = 136.0 + idx.to_f32() * 58.0
     let card = ui.Rect.new(74.0, y, 812.0, 46.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "lr_bg_$idx", card, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "lr_bg_$idx", card, bloodshot.PanelSpec {
         radius: 10.0,
         fill: with_alpha(CARD, row_a),
         border: with_alpha(BORDER_SUBTLE, row_a),
@@ -235,37 +240,37 @@ priv fn draw_leader_row(
 
     // Rank badge
     let rb = ui.Rect.new(88.0, y + 10.0, 32.0, 26.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "lr_rk_$idx", rb, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "lr_rk_$idx", rb, bloodshot.PanelSpec {
         radius: 6.0,
         fill: with_alpha(bar_color, 0.22 * row_a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "lr_rt_$idx", rank_label, bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "lr_rt_$idx", rank_label, bloodshot.TextSpec {
         x: 96.0, y: y + 15.0, size_pt: 12.0, face: ui.FACE_MONO, ink: with_alpha(INK_HI, row_a),
     })
 
     // Repo slug
-    bloodshot.draw_text_spec(mut v, mut stage, "lr_nm_$idx", repo_name, bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "lr_nm_$idx", repo_name, bloodshot.TextSpec {
         x: 134.0, y: y + 14.0, size_pt: 15.0, face: ui.FACE_SEMIBOLD, ink: with_alpha(INK_HI, row_a),
     })
 
-    // Common-zero star bar track (x=420..776, width 356pt)
-    let track = ui.Rect.new(420.0, y + 18.0, 356.0, 10.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "lr_tr_$idx", track, bloodshot.PanelSpec {
+    // Common-zero star-gain bar track (x=420..766, width 346pt)
+    let track = ui.Rect.new(420.0, y + 18.0, 346.0, 10.0)
+    let _ = bloodshot.draw_panel(mut v, "lr_tr_$idx", track, bloodshot.PanelSpec {
         radius: 5.0,
         fill: with_alpha(TRACK_BG, row_a),
     })
     let fill_u = ease_out(bloodshot.ramp(t, bloodshot.ms(start_ms + 80), bloodshot.ms(540)))
-    let fill_w = 4.0 + (356.0 * ratio - 4.0) * fill_u
+    let fill_w = 4.0 + (346.0 * ratio - 4.0) * fill_u
     let fill = ui.Rect.new(420.0, y + 18.0, fill_w, 10.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "lr_fl_$idx", fill, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "lr_fl_$idx", fill, bloodshot.PanelSpec {
         radius: 5.0,
         fill: with_alpha(bar_color, row_a * fill_u),
     })
 
-    // Star count
-    let shown = (stars.to_f32() * ease_out(bloodshot.ramp(t, bloodshot.ms(start_ms + 60), bloodshot.ms(520))) + 0.5).to_u64()
-    bloodshot.draw_text_spec(mut v, mut stage, "lr_st_$idx", fmt_u64_commas(shown), bloodshot.TextSpec {
-        x: 794.0, y: y + 14.5, size_pt: 14.0, face: ui.FACE_MONO, ink: with_alpha(INK_HI, row_a),
+    // Star gain delta
+    let shown = (gain.to_f32() * ease_out(bloodshot.ramp(t, bloodshot.ms(start_ms + 60), bloodshot.ms(520))) + 0.5).to_u64()
+    bloodshot.draw_text(mut v, mut stage, "lr_st_$idx", fmt_plus_u64(shown), bloodshot.TextSpec {
+        x: 786.0, y: y + 14.5, size_pt: 14.0, face: ui.FACE_MONO, ink: with_alpha(EMERALD, row_a),
     })
 }
 
@@ -277,19 +282,19 @@ priv fn draw_act3(
     let a = window_alpha(t, 5140, 7860, 200, 220)
     if a <= 0.005 { return }
 
-    bloodshot.draw_text_spec(mut v, mut stage, "a3_ey", "TOP STARRED PROJECTS", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a3_ey", "RISING STARS  ·  RECENT STAR GAINS", bloodshot.TextSpec {
         x: 74.0, y: 54.0, size_pt: 12.0, face: ui.FACE_SEMIBOLD, ink: with_alpha(CRIMSON_GLOW, a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "a3_h", "Most-starred Blood open-source repos on GitHub", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a3_h", "Fastest-growing Blood open-source repos this week", bloodshot.TextSpec {
         x: 74.0, y: 78.0, size_pt: 25.0, face: ui.FACE_BOLD, ink: with_alpha(INK_HI, a),
     })
 
-    draw_leader_row(mut v, mut stage, 0, "01", "anomalyco/bloodshot", 4679, 1.000, CRIMSON, t, 5200, a)
-    draw_leader_row(mut v, mut stage, 1, "02", "context-dot-dev/blood-browser", 3360, 0.718, ui.Color.srgb(238u8, 66u8, 82u8, 1.0), t, 5340, a)
-    draw_leader_row(mut v, mut stage, 2, "03", "anomalyco/baku", 1675, 0.358, bloodshot.mix_color(CRIMSON, AMBER, 0.4), t, 5480, a)
-    draw_leader_row(mut v, mut stage, 3, "04", "samueljcook/vorma", 497, 0.145, AMBER, t, 5620, a)
-    draw_leader_row(mut v, mut stage, 4, "05", "danielwh2/dormer", 471, 0.138, AMBER, t, 5760, a)
-    draw_leader_row(mut v, mut stage, 5, "06", "erkamyaman/blood-native", 428, 0.128, AMBER, t, 5900, a)
+    draw_rising_row(mut v, mut stage, 0, "01", "anomalyco/bloodshot", 4054, 1.000, CRIMSON, t, 5200, a)
+    draw_rising_row(mut v, mut stage, 1, "02", "context-dot-dev/blood-browser", 2728, 0.673, ui.Color.srgb(238u8, 66u8, 82u8, 1.0), t, 5340, a)
+    draw_rising_row(mut v, mut stage, 2, "03", "Dafenxz0/blooddesk", 929, 0.245, bloodshot.mix_color(CRIMSON, AMBER, 0.4), t, 5480, a)
+    draw_rising_row(mut v, mut stage, 3, "04", "anomalyco/blood-web", 463, 0.155, AMBER, t, 5620, a)
+    draw_rising_row(mut v, mut stage, 4, "05", "lusor-ai/blood-phone", 431, 0.145, AMBER, t, 5760, a)
+    draw_rising_row(mut v, mut stage, 5, "06", "awesamarth/bloodify", 408, 0.138, EMERALD, t, 5900, a)
 }
 
 priv fn draw_act4(
@@ -301,11 +306,11 @@ priv fn draw_act4(
     let a = window_alpha(t, 7940, 10000, 200, 160)
     if a <= 0.005 { return }
 
-    // Terminal card showcasing pure-Blood CLI
+    // Terminal card showcasing pure-Blood CLI + blood-web site generator
     let card_u = ease_out(bloodshot.ramp(t, bloodshot.ms(7950), bloodshot.ms(400)))
     let y_off = (1.0 - card_u) * 14.0
     let term = ui.Rect.new(130.0, 96.0 + y_off, 700.0, 174.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "a4_term", term, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "a4_term", term, bloodshot.PanelSpec {
         radius: 16.0,
         fill: with_alpha(CARD_DARK, a),
         border: with_alpha(BORDER_CRIMSON, a),
@@ -313,7 +318,7 @@ priv fn draw_act4(
         shadow_alpha: 0.3 * a,
     })
 
-    bloodshot.draw_text_spec(mut v, mut stage, "a4_hdr", "PURE BLOOD CLI  ·  ZERO PYTHON / JS / RUST", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a4_hdr", "PURE BLOOD + BLOOD-WEB  ·  ZERO PYTHON / JS / RUST", bloodshot.TextSpec {
         x: 158.0, y: 118.0 + y_off, size_pt: 11.0, face: ui.FACE_MONO, ink: with_alpha(CRIMSON_GLOW, a),
     })
 
@@ -321,29 +326,29 @@ priv fn draw_act4(
     let l2_a = ease_out(bloodshot.ramp(t, bloodshot.ms(8320), bloodshot.ms(260))) * a
     let l3_a = ease_out(bloodshot.ramp(t, bloodshot.ms(8560), bloodshot.ms(260))) * a
 
-    bloodshot.draw_text_spec(mut v, mut stage, "a4_l1", "$ blood run -- sync && blood run -- render", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a4_l1", "$ blood run -- sync && blood run -- site", bloodshot.TextSpec {
         x: 158.0, y: 152.0 + y_off, size_pt: 15.0, face: ui.FACE_MONO, ink: with_alpha(INK_HI, l1_a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "a4_l2", "$ blood run -- check", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a4_l2", "$ blood run -- check", bloodshot.TextSpec {
         x: 158.0, y: 186.0 + y_off, size_pt: 15.0, face: ui.FACE_MONO, ink: with_alpha(INK_MID, l2_a),
     })
-    bloodshot.draw_text_spec(mut v, mut stage, "a4_l3", "ok: 165 projects across 12 categories (19,044 stars)", bloodshot.TextSpec {
+    bloodshot.draw_text(mut v, mut stage, "a4_l3", "ok: 203 projects across 12 categories (32,987 stars)", bloodshot.TextSpec {
         x: 158.0, y: 222.0 + y_off, size_pt: 14.0, face: ui.FACE_MONO, ink: with_alpha(EMERALD, l3_a),
     })
 
     // Final CTA lockup
     let cta_u = ease_out(bloodshot.ramp(t, bloodshot.ms(8450), bloodshot.ms(420)))
     let cta_a = cta_u * a
-    draw_centered_text(mut v, mut stage, "a4_url", "github.com/devswha/awesome-blood", r.cta_url_w, 326.0, 32.0, ui.FACE_BOLD, with_alpha(INK_HI, cta_a))
+    draw_centered_text(mut v, mut stage, "a4_url", "devswha.github.io/awesome-blood", r.cta_url_w, 326.0, 32.0, ui.FACE_BOLD, with_alpha(INK_HI, cta_a))
 
     let bar_w = 4.0 + 176.0 * cta_u
     let bar = ui.Rect.new(480.0 - bar_w * 0.5, 376.0, bar_w, 3.0)
-    let _ = bloodshot.draw_panel_spec(mut v, "a4_bar", bar, bloodshot.PanelSpec {
+    let _ = bloodshot.draw_panel(mut v, "a4_bar", bar, bloodshot.PanelSpec {
         radius: 1.5,
         fill: with_alpha(CRIMSON, cta_a),
     })
 
-    draw_centered_text(mut v, mut stage, "a4_sub", "Built in pure Blood  ·  Nightly GitHub Star Sync  ·  Rendered with Bloodshot", r.cta_sub_w, 398.0, 15.0, ui.FACE_MEDIUM, with_alpha(INK_MID, cta_a))
+    draw_centered_text(mut v, mut stage, "a4_sub", "Submit via GitHub Issue -> Auto-PR  ·  github.com/devswha/awesome-blood", r.cta_sub_w, 398.0, 15.0, ui.FACE_MEDIUM, with_alpha(INK_MID, cta_a))
 }
 
 impl bloodshot.Painter for Rig {
@@ -367,7 +372,7 @@ impl bloodshot.Painter for Rig {
             .with_pulse(3, p3)
 
         v.stack("root", ui.Box { w: ui.Sizing.Fill, h: ui.Sizing.Fill }) { mut v =>
-            stage.set_cinema_grade(bloodshot.gpu.CinemaGrade.apple_dark())
+            stage.set_cinema_grade(bloodshot.gpu.CinemaGrade.apple_dark().with_grain_frame(sample.frame, 0u64))
             stage.ink_water(stage.canvas, field, now_s)
 
             draw_act1(r, t, mut v, mut stage)
@@ -400,7 +405,7 @@ priv fn build_scene(wav_path: str) -> bloodshot.Scene<Rig> needs { std.sys.Fs, b
     seq.seek(bloodshot.ms(2500))
     let _ = seq.beat("Stats")
     seq.seek(bloodshot.ms(5100))
-    let _ = seq.beat("Leaderboard")
+    let _ = seq.beat("RisingStars")
     seq.seek(bloodshot.ms(7950))
     let _ = seq.beat("CTA")
     seq.seek(dur)
@@ -437,13 +442,13 @@ priv fn build_scene(wav_path: str) -> bloodshot.Scene<Rig> needs { std.sys.Fs, b
             ..bloodshot.CanvasSpec.hd1080p60()
         },
         rig: Rig {
-            pill_w: bloodshot.exact_advance("PURE BLOOD  ·  165 OPEN-SOURCE PROJECTS", 12.0, ui.FACE_SEMIBOLD),
+            pill_w: bloodshot.exact_advance("WEEKLY RISING STARS  ·  JAN 2027  ·  203 PROJECTS", 12.0, ui.FACE_SEMIBOLD),
             title_w: bloodshot.exact_advance("Awesome Blood", 68.0, ui.FACE_BOLD),
-            sub_w: bloodshot.exact_advance("Star-ranked ecosystem for the Blood programming language.", 19.0, ui.FACE_REGULAR),
-            url_sm_w: bloodshot.exact_advance("github.com/devswha/awesome-blood", 14.0, ui.FACE_MONO),
-            act2_pill_w: bloodshot.exact_advance("Core compiler anomalyco/blood  ·  16,710 stars  ·  Zero external scripts", 13.0, ui.FACE_MEDIUM),
-            cta_url_w: bloodshot.exact_advance("github.com/devswha/awesome-blood", 32.0, ui.FACE_BOLD),
-            cta_sub_w: bloodshot.exact_advance("Built in pure Blood  ·  Nightly GitHub Star Sync  ·  Rendered with Bloodshot", 15.0, ui.FACE_MEDIUM),
+            sub_w: bloodshot.exact_advance("200+ curated open-source repos for the Blood language.", 19.0, ui.FACE_REGULAR),
+            url_sm_w: bloodshot.exact_advance("devswha.github.io/awesome-blood", 14.0, ui.FACE_MONO),
+            act2_pill_w: bloodshot.exact_advance("Pure Blood CLI  ·  anomalyco/blood-web Live Site  ·  Auto-PR Bot", 13.0, ui.FACE_MEDIUM),
+            cta_url_w: bloodshot.exact_advance("devswha.github.io/awesome-blood", 32.0, ui.FACE_BOLD),
+            cta_sub_w: bloodshot.exact_advance("Submit via GitHub Issue -> Auto-PR  ·  github.com/devswha/awesome-blood", 15.0, ui.FACE_MEDIUM),
         },
         auto_glide: true,
         audio: [bloodshot.AudioClip.single(wav_path)],
