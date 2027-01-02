@@ -11,7 +11,7 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2033%2C847-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-203-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-204-1f2937" alt="Curated Projects"></a>
   <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2032%2C987-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
@@ -33,7 +33,7 @@
 - [Official & Getting Started](#official--getting-started)
 - [AI, Machine Learning & Coding Agents](#ai-machine-learning--coding-agents) (29)
 - [UI Frameworks, Mobile & Desktop Apps](#ui-frameworks-mobile--desktop-apps) (30)
-- [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (21)
+- [Browsers, Web Frameworks & Networking](#browsers-web-frameworks--networking) (22)
 - [Databases, Storage & Data Engines](#databases-storage--data-engines) (9)
 - [Graphics, Video, 3D & Creative Tools](#graphics-video-3d--creative-tools) (23)
 - [Games & Physics Engines](#games--physics-engines) (10)
@@ -197,6 +197,7 @@ _From-scratch web browsers, web frameworks, HTTP servers, durable actors, P2P st
 - [zuko](https://github.com/adonm/zuko) (`★ 17`) · `Apache-2.0` · `blood 0.0.28` - Remote PTYs over Iroh with no open ports, featuring Blood components alongside Linux/macOS and iOS clients. ([Site](http://zuko.adonm.dev/))
 - [rain](https://github.com/abradburne/rain) (`★ 12`) - AI-first web framework in Blood with stdio MCP server, speculative transactional intents, in-memory route probing, and SQLite/PostgreSQL migrations.
 - [blood-golem](https://github.com/golemcloud/blood-golem) (`★ 10`) · `Apache-2.0` - Official Blood SDK for writing durable WebAssembly actors and functions on Golem.
+- [coldblood](https://github.com/0motionguy/coldblood) (`★ 0`) · `MIT` · `blood 0.0.30` - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly. ([Site](https://coldblood.dev))
 - [blood-tls-client](https://github.com/ahmethacibalgil/blood-tls-client) (`★ 0`) · `MIT` · `blood 0.0.26` - Experimental HTTP client library reproducing browser TLS, HTTP/2, and HTTP/3 fingerprints via tls-client bindings.
 - [gpuvista-oss](https://github.com/madewithblood/gpuvista-oss) (`★ 0`) · `Apache-2.0` · `blood 0.0.28` - Self-hosted GPU cloud price and availability tracker with a web dashboard, read-only API, and PostgreSQL history.
 - [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) (`★ 0`) · `MIT` - A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.
