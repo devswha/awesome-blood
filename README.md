@@ -351,7 +351,7 @@ _Tree-sitter grammars, editor extensions (VS Code, Zed, Neovim, Vim, Emacs, JetB
 _Cross-language benchmark suites and formal verification projects built on Blood._
 
 - [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) (`★ 53` · `+27`) · `MIT` · `blood 0.0.29` - Reproducible zero-unsafe Blood benchmark suite comparing against Rust, C, C++, Go, and Zig.
-- [Bloath](https://github.com/komplexkonjugat/bloath) (`★ 24` · `+8`) · `MIT` · `blood 0.0.30` - Formal proof and contract verification showcase written in Blood. ([Site](https://www.bloath.dev/))
+- [Bloath](https://github.com/komplexkonjugat/bloath) (`★ 24` · `+8`) · `MIT` · `blood 0.0.30` - Formal verifier for Blood with a 620-line pure-Blood proof kernel, machine-code validation, and independent Lean 4 soundness proofs. ([Site](https://www.bloath.dev/))
 - [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) (`★ 1`) · `MIT` - Pure-Blood CLI (fab) and agent skill for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules.
 - [contract-as-a-code](https://github.com/lazy9sascha/contract-as-a-code) (`★ 1`) · `MIT` - CLI written in Rust that locks the contracts in Blood code after the owner accepts them and blocks a change to a clause, a type or a helper that a contract uses. ([Site](https://lazy9sascha.github.io/contract-as-a-code/))
 
